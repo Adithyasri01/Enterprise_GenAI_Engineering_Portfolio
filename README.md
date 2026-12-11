@@ -1,12 +1,12 @@
 # Enterprise GenAI Engineering Portfolio
 
-**Adithya Kumar Sridhar** | Public benchmark experiments in generative AI engineering.
+**Adithya Kumar Sridhar** | Public benchmark dataset experiments in generative AI engineering.
 
 Five research-oriented prototypes with a master Colab notebook and independent project notebooks.
 
 ## Projects (in execution order)
 
-| Project | Dataset | Enhanced implementation | Previous measured baseline |
+| Project | Dataset | Enhanced implementation | Measured baseline |
 |---|---|---|---|
 | [01 Enterprise-Hybrid-RAG](01-Enterprise-Hybrid-RAG/README.md) | SciFact | Hybrid lexical/dense retrieval and cross-encoder reranking | 78.03% Recall@10; 58.05% MRR@10 |
 | [02 Intelligent-LLM-Gateway](02-Intelligent-LLM-Gateway/README.md) | Stanford Alpaca | Instruction-length workload routing simulation | 52,002 workloads; 51,945 short / 57 long |
