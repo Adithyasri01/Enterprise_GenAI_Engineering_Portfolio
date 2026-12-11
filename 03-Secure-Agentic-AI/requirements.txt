@@ -1,0 +1,9 @@
+datasets
+pyarrow
+scikit-learn
+pandas
+requests
+sentence-transformers
+transformers
+accelerate
+sqlglot

@@ -1,0 +1,6 @@
+project,status,samples,recall_at_10,mrr_at_10,short_route,long_route,accuracy,macro_f1,covered,exact_match,candidate_accuracy
+Hybrid RAG,completed,300,0.7803333333333334,0.5805330687830688,,,,,,,
+Gateway workload simulation,completed,52002,,,51945.0,57.0,,,,,
+Agent security,completed,116,,,,,0.8620689655172413,0.861036238394729,,,
+Text-to-SQL,completed,1034,,,,,,,0.0,0.0,
+LLM evaluation,completed,790,,,,,,,,,0.49746835443037973
