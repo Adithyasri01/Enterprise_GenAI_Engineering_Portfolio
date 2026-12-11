@@ -1,0 +1,6 @@
+project,status,samples,recall_at_10,mrr_at_10,short_route,long_route,accuracy,macro_f1,error,candidate_accuracy
+Hybrid RAG,completed,300.0,0.8388888888888889,0.6669074074074073,,,,,,
+Gateway workload simulation,completed,52002.0,,,51945.0,57.0,,,,
+Agent security,completed,116.0,,,,,0.8620689655172413,0.8605769230769231,,
+Text-to-SQL,blocked,,,,,,,,404 Client Error: Not Found for url: https://raw.githubusercontent.com/taoyds/spider/master/tables.json,
+LLM evaluation,completed,790.0,,,,,,,,0.3987341772151899
